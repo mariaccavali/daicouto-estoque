@@ -1,0 +1,50 @@
+<%- include('partials/topo', { titulo: 'Saída de estoque', ativo: 'movimentacoes', trilha: ['Movimentações', 'Saída de estoque'] }) %>
+
+<section class="banner">
+  <h1>Saída de estoque</h1>
+  <p>Registre a retirada de produtos do estoque</p>
+</section>
+
+<div class="area">
+  <nav class="abas" aria-label="Tipo de movimentação">
+    <a href="/movimentacoes/entrada" class="aba">Entrada</a>
+    <a href="/movimentacoes/saida" class="aba ativa" aria-current="page">Saída</a>
+  </nav>
+
+  <form id="form-movimentacao" class="movimentacao movimentacao-larga" novalidate>
+    <div class="grade-form">
+      <div class="campo col-2">
+        <label for="produto">Produto</label>
+        <select id="produto" required><option value="">Carregando...</option></select>
+      </div>
+      <div class="campo">
+        <label for="disponivel">Quantidade disponível</label>
+        <input type="text" id="disponivel" readonly placeholder="Selecione um produto">
+      </div>
+      <div class="campo">
+        <label for="quantidade">Quantidade de saída</label>
+        <input type="number" id="quantidade" min="1" step="1" placeholder="Ex.: 5" required>
+      </div>
+      <div class="campo">
+        <label for="data">Data da saída</label>
+        <input type="date" id="data" required>
+      </div>
+      <div class="campo">
+        <label for="motivo">Motivo da saída</label>
+        <select id="motivo">
+          <option>Venda</option>
+          <option>Perda ou avaria</option>
+          <option>Uso pessoal</option>
+          <option>Doação</option>
+          <option>Outro</option>
+        </select>
+      </div>
+      <div class="botoes col-2">
+        <a href="/" class="botao">Cancelar</a>
+        <button type="submit" class="botao botao-cheio" id="botao-salvar">Registrar saída</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+<%- include('partials/fim', { scripts: ['saida.js'] }) %>

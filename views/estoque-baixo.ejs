@@ -1,0 +1,34 @@
+<%- include('partials/topo', { titulo: 'Estoque baixo', ativo: 'estoque-baixo', trilha: ['Consultar produtos', 'Controle de estoque'] }) %>
+
+<section class="banner">
+  <h1>Produtos - Estoque Baixo</h1>
+  <p class="atencao"><i data-icone="alert"></i> ATENÇÃO! Alguns produtos estão com o estoque baixo. Considere realizar a reposição.</p>
+</section>
+
+<div class="area">
+  <div class="barra-acoes">
+    <label class="busca">
+      <i data-icone="search"></i>
+      <input type="search" id="busca" placeholder="Buscar produto pelo nome" aria-label="Buscar produto pelo nome">
+    </label>
+    <a href="/movimentacoes/entrada" class="botao botao-cheio"><i data-icone="plus"></i> Repor produto</a>
+  </div>
+
+  <div class="tabela-wrap">
+    <table>
+      <thead>
+        <tr><th>Produto</th><th>Quantidade</th><th>Ações</th></tr>
+      </thead>
+      <tbody id="corpo-tabela">
+        <tr><td colspan="3" class="vazio">Carregando...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="rodape-tabela">
+    <span id="texto-rodape"></span>
+    <div id="paginacao" class="paginacao"></div>
+  </div>
+</div>
+
+<%- include('partials/fim', { scripts: ['estoque-baixo.js'] }) %>

@@ -1,0 +1,44 @@
+<%- include('partials/topo', { titulo: 'Início', ativo: 'inicio', trilha: ['Menu inicial', 'Controle de estoque'] }) %>
+
+<section class="banner banner-grande">
+  <div class="banner-texto">
+    <h1>Olá, seja bem-vinda<br>ao sistema!</h1>
+    <p>Organize seus produtos e acompanhe as movimentações do seu estoque de maneira simples e prática.</p>
+    <a href="/produtos" class="botao botao-cheio">Acessar produtos <i data-icone="arrow-right"></i></a>
+  </div>
+  <%# Para usar uma foto no banner, salve como public/img/banner.png %>
+  <div class="banner-imagem" aria-hidden="true"></div>
+</section>
+
+<div class="area">
+  <h2 class="divisor"><span>O que deseja fazer?</span></h2>
+
+  <section class="atalhos">
+    <a class="atalho" href="/produtos/novo">
+      <i data-icone="box-plus"></i>
+      <h3>Cadastrar produto</h3>
+      <p>Adicione novos produtos ao estoque</p>
+      <span class="botao botao-cheio botao-pequeno">Acessar <i data-icone="arrow-right"></i></span>
+    </a>
+    <a class="atalho" href="/produtos">
+      <i data-icone="search"></i>
+      <h3>Consultar produto</h3>
+      <p>Encontre os produtos cadastrados</p>
+      <span class="botao botao-cheio botao-pequeno">Acessar <i data-icone="arrow-right"></i></span>
+    </a>
+    <a class="atalho" href="/movimentacoes/entrada">
+      <i data-icone="entrada"></i>
+      <h3>Registrar entrada</h3>
+      <p>Atualize o estoque com os produtos recebidos</p>
+      <span class="botao botao-cheio botao-pequeno">Acessar <i data-icone="arrow-right"></i></span>
+    </a>
+    <a class="atalho" href="/movimentacoes/saida">
+      <i data-icone="saida"></i>
+      <h3>Registrar saída</h3>
+      <p>Registre os produtos retirados do estoque</p>
+      <span class="botao botao-cheio botao-pequeno">Acessar <i data-icone="arrow-right"></i></span>
+    </a>
+  </section>
+</div>
+
+<%- include('partials/fim', { scripts: [] }) %>
