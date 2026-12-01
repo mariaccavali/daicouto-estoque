@@ -1,0 +1,33 @@
+<%- include('partials/topo', { titulo: 'Acessibilidade', ativo: 'acessibilidade', trilha: ['Acessibilidade', 'Controle de estoque'] }) %>
+
+<section class="banner">
+  <h1>Acessibilidade</h1>
+  <p>Uma experiência mais confortável para você!</p>
+</section>
+
+<div class="area">
+  <form id="form-acessibilidade" class="opcoes-acessibilidade">
+    <label class="opcao">
+      <span class="opcao-icone">A+</span>
+      <span class="opcao-texto">Aumentar fonte</span>
+      <input type="checkbox" role="switch" id="fonte-grande" class="interruptor">
+    </label>
+    <label class="opcao">
+      <span class="opcao-icone">A-</span>
+      <span class="opcao-texto">Diminuir fonte</span>
+      <input type="checkbox" role="switch" id="fonte-pequena" class="interruptor">
+    </label>
+    <label class="opcao">
+      <span class="opcao-icone"><span class="meio-circulo" aria-hidden="true"></span></span>
+      <span class="opcao-texto">Modo alto contraste</span>
+      <input type="checkbox" role="switch" id="alto-contraste" class="interruptor">
+    </label>
+
+    <div class="botoes">
+      <button type="button" class="botao" id="botao-cancelar"><i data-icone="arrow-left"></i> Cancelar</button>
+      <button type="submit" class="botao botao-cheio">Salvar alteração</button>
+    </div>
+  </form>
+</div>
+
+<%- include('partials/fim', { scripts: ['pagina-acessibilidade.js'] }) %>
