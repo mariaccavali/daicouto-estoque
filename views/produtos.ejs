@@ -1,0 +1,34 @@
+<%- include('partials/topo', { titulo: 'Produtos', ativo: 'produtos', trilha: ['Consultar produtos', 'Controle de estoque'] }) %>
+
+<section class="banner">
+  <h1>Produtos cadastrados</h1>
+  <p>Visualize e gerencie os produtos do seu estoque</p>
+</section>
+
+<div class="area">
+  <div class="barra-acoes">
+    <label class="busca">
+      <i data-icone="search"></i>
+      <input type="search" id="busca" placeholder="Buscar produto pelo nome" aria-label="Buscar produto pelo nome">
+    </label>
+    <a href="/produtos/novo" class="botao botao-cheio"><i data-icone="plus"></i> Cadastrar produto</a>
+  </div>
+
+  <div class="tabela-wrap">
+    <table>
+      <thead>
+        <tr><th>Produto</th><th>Marca</th><th>Categoria</th><th>Tamanho</th><th>Quantidade</th><th>Ações</th></tr>
+      </thead>
+      <tbody id="corpo-tabela">
+        <tr><td colspan="6" class="vazio">Carregando...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="rodape-tabela">
+    <span id="texto-rodape"></span>
+    <div id="paginacao" class="paginacao"></div>
+  </div>
+</div>
+
+<%- include('partials/fim', { scripts: ['produtos.js'] }) %>
