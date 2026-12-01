@@ -1,0 +1,23 @@
+<%# Menu lateral. Para criar um item novo, basta adicionar uma linha na lista abaixo. %>
+<%
+const itens = [
+  { chave: 'inicio',         texto: 'Início',         url: '/',                      icone: 'home' },
+  { chave: 'produtos',       texto: 'Produtos',       url: '/produtos',              icone: 'box' },
+  { chave: 'movimentacoes',  texto: 'Movimentações',  url: '/movimentacoes/entrada', icone: 'swap' },
+  { chave: 'estoque-baixo',  texto: 'Estoque Baixo',  url: '/estoque-baixo',         icone: 'alert' },
+  { chave: 'acessibilidade', texto: 'Acessibilidade', url: '/acessibilidade',        icone: 'access' }
+];
+%>
+<aside class="menu-lateral">
+  <a href="/" class="logo" aria-label="Dai Couto Cosméticos - início">
+    <span class="logo-nome">Dai Couto</span>
+    <span class="logo-sub">cosméticos</span>
+  </a>
+  <nav aria-label="Menu principal">
+    <% itens.forEach(function (item) { %>
+      <a href="<%= item.url %>" class="menu-item<%= item.chave === ativo ? ' ativo' : '' %>"<%- item.chave === ativo ? ' aria-current="page"' : '' %>>
+        <i data-icone="<%= item.icone %>"></i><%= item.texto %>
+      </a>
+    <% }) %>
+  </nav>
+</aside>

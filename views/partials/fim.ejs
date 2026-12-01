@@ -1,0 +1,10 @@
+<%# Parte de baixo de TODAS as telas. Variável recebida: scripts (lista de arquivos de public/js) %>
+  </main>
+</div>
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+<script src="/js/comum.js"></script>
+<% scripts.forEach(function (arquivo) { %>
+<script src="/js/<%= arquivo %>"></script>
+<% }) %>
+</body>
+</html>
