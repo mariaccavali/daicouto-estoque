@@ -1,0 +1,212 @@
+[
+  {
+    "_id": {
+      "$oid": "a10000000000000000000001"
+    },
+    "codigo": "PDEMO01",
+    "nome": "Shampoo Hidratante",
+    "marca": "Lumiere",
+    "categoria": "Cabelos",
+    "tamanho": "350 ml",
+    "preco": 32.9,
+    "quantidade": 18,
+    "descricao": "Shampoo para cabelos secos, uso diário.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000002"
+    },
+    "codigo": "PDEMO02",
+    "nome": "Condicionador Hidratante",
+    "marca": "Lumiere",
+    "categoria": "Cabelos",
+    "tamanho": "350 ml",
+    "preco": 34.9,
+    "quantidade": 15,
+    "descricao": "Condicionador para uso após o shampoo.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000003"
+    },
+    "codigo": "PDEMO03",
+    "nome": "Máscara de Reconstrução",
+    "marca": "Lumiere",
+    "categoria": "Cabelos",
+    "tamanho": "300 g",
+    "preco": 54.9,
+    "quantidade": 4,
+    "descricao": "Máscara capilar para cabelos danificados.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000004"
+    },
+    "codigo": "PDEMO04",
+    "nome": "Creme para Pentear",
+    "marca": "Brisa",
+    "categoria": "Cabelos",
+    "tamanho": "250 ml",
+    "preco": 27.5,
+    "quantidade": 9,
+    "descricao": "Define e controla o frizz.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000005"
+    },
+    "codigo": "PDEMO05",
+    "nome": "Sérum Facial Vitamina C",
+    "marca": "Aurora",
+    "categoria": "Rosto",
+    "tamanho": "30 ml",
+    "preco": 89.9,
+    "quantidade": 6,
+    "descricao": "Sérum antioxidante para uso diário.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000006"
+    },
+    "codigo": "PDEMO06",
+    "nome": "Hidratante Facial FPS 30",
+    "marca": "Aurora",
+    "categoria": "Rosto",
+    "tamanho": "50 g",
+    "preco": 64.9,
+    "quantidade": 3,
+    "descricao": "Hidratante com proteção solar.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000007"
+    },
+    "codigo": "PDEMO07",
+    "nome": "Sabonete Líquido Facial",
+    "marca": "Aurora",
+    "categoria": "Rosto",
+    "tamanho": "150 ml",
+    "preco": 29.9,
+    "quantidade": 22,
+    "descricao": "Limpeza suave para todos os tipos de pele.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000008"
+    },
+    "codigo": "PDEMO08",
+    "nome": "Creme Hidratante Corporal",
+    "marca": "Brisa",
+    "categoria": "Corpo",
+    "tamanho": "400 ml",
+    "preco": 38,
+    "quantidade": 14,
+    "descricao": "Hidratação por 24 horas.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000009"
+    },
+    "codigo": "PDEMO09",
+    "nome": "Óleo Corporal de Amêndoas",
+    "marca": "Brisa",
+    "categoria": "Corpo",
+    "tamanho": "120 ml",
+    "preco": 42.5,
+    "quantidade": 0,
+    "descricao": "Óleo para massagem e hidratação.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000010"
+    },
+    "codigo": "PDEMO10",
+    "nome": "Esfoliante Corporal de Café",
+    "marca": "Brisa",
+    "categoria": "Corpo",
+    "tamanho": "200 g",
+    "preco": 45,
+    "quantidade": 7,
+    "descricao": "Esfoliação suave e revitalizante.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000011"
+    },
+    "codigo": "PDEMO11",
+    "nome": "Batom Cremoso Rosé",
+    "marca": "Velvet",
+    "categoria": "Maquiagem",
+    "tamanho": "3,5 g",
+    "preco": 24.9,
+    "quantidade": 25,
+    "descricao": "Acabamento cremoso, cor rosé.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000012"
+    },
+    "codigo": "PDEMO12",
+    "nome": "Base Líquida Tom Médio",
+    "marca": "Velvet",
+    "categoria": "Maquiagem",
+    "tamanho": "30 ml",
+    "preco": 59.9,
+    "quantidade": 5,
+    "descricao": "Cobertura média, efeito natural.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000013"
+    },
+    "codigo": "PDEMO13",
+    "nome": "Máscara de Cílios Preta",
+    "marca": "Velvet",
+    "categoria": "Maquiagem",
+    "tamanho": "8 ml",
+    "preco": 33.9,
+    "quantidade": 11,
+    "descricao": "Volume e alongamento.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000014"
+    },
+    "codigo": "PDEMO14",
+    "nome": "Perfume Floral",
+    "marca": "Essência",
+    "categoria": "Perfumaria",
+    "tamanho": "100 ml",
+    "preco": 129.9,
+    "quantidade": 8,
+    "descricao": "Fragrância floral suave.",
+    "imagem": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000015"
+    },
+    "codigo": "PDEMO15",
+    "nome": "Desodorante Colônia",
+    "marca": "Essência",
+    "categoria": "Perfumaria",
+    "tamanho": "200 ml",
+    "preco": 49.9,
+    "quantidade": 2,
+    "descricao": "Fragrância fresca para uso diário.",
+    "imagem": ""
+  }
+]

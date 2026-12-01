@@ -1,0 +1,197 @@
+[
+  {
+    "_id": {
+      "$oid": "a10000000000000000000101"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000001"
+    },
+    "produtoNome": "Shampoo Hidratante",
+    "tipo": "entrada",
+    "quantidade": 30,
+    "data": {
+      "$date": "2026-10-05T12:00:00.000Z"
+    },
+    "motivo": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000102"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000001"
+    },
+    "produtoNome": "Shampoo Hidratante",
+    "tipo": "saida",
+    "quantidade": 12,
+    "data": {
+      "$date": "2026-10-20T12:00:00.000Z"
+    },
+    "motivo": "Venda"
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000103"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000003"
+    },
+    "produtoNome": "Máscara de Reconstrução",
+    "tipo": "entrada",
+    "quantidade": 10,
+    "data": {
+      "$date": "2026-10-06T12:00:00.000Z"
+    },
+    "motivo": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000104"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000003"
+    },
+    "produtoNome": "Máscara de Reconstrução",
+    "tipo": "saida",
+    "quantidade": 6,
+    "data": {
+      "$date": "2026-10-25T12:00:00.000Z"
+    },
+    "motivo": "Venda"
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000105"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000006"
+    },
+    "produtoNome": "Hidratante Facial FPS 30",
+    "tipo": "entrada",
+    "quantidade": 10,
+    "data": {
+      "$date": "2026-10-08T12:00:00.000Z"
+    },
+    "motivo": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000106"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000006"
+    },
+    "produtoNome": "Hidratante Facial FPS 30",
+    "tipo": "saida",
+    "quantidade": 7,
+    "data": {
+      "$date": "2026-11-02T12:00:00.000Z"
+    },
+    "motivo": "Venda"
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000107"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000009"
+    },
+    "produtoNome": "Óleo Corporal de Amêndoas",
+    "tipo": "entrada",
+    "quantidade": 8,
+    "data": {
+      "$date": "2026-10-10T12:00:00.000Z"
+    },
+    "motivo": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000108"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000009"
+    },
+    "produtoNome": "Óleo Corporal de Amêndoas",
+    "tipo": "saida",
+    "quantidade": 8,
+    "data": {
+      "$date": "2026-11-05T12:00:00.000Z"
+    },
+    "motivo": "Venda"
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000109"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000011"
+    },
+    "produtoNome": "Batom Cremoso Rosé",
+    "tipo": "entrada",
+    "quantidade": 30,
+    "data": {
+      "$date": "2026-10-12T12:00:00.000Z"
+    },
+    "motivo": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000110"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000011"
+    },
+    "produtoNome": "Batom Cremoso Rosé",
+    "tipo": "saida",
+    "quantidade": 5,
+    "data": {
+      "$date": "2026-11-10T12:00:00.000Z"
+    },
+    "motivo": "Venda"
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000111"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000015"
+    },
+    "produtoNome": "Desodorante Colônia",
+    "tipo": "entrada",
+    "quantidade": 6,
+    "data": {
+      "$date": "2026-10-15T12:00:00.000Z"
+    },
+    "motivo": ""
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000112"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000015"
+    },
+    "produtoNome": "Desodorante Colônia",
+    "tipo": "saida",
+    "quantidade": 1,
+    "data": {
+      "$date": "2026-11-12T12:00:00.000Z"
+    },
+    "motivo": "Amostra para cliente"
+  },
+  {
+    "_id": {
+      "$oid": "a10000000000000000000113"
+    },
+    "produto": {
+      "$oid": "a10000000000000000000015"
+    },
+    "produtoNome": "Desodorante Colônia",
+    "tipo": "saida",
+    "quantidade": 3,
+    "data": {
+      "$date": "2026-11-18T12:00:00.000Z"
+    },
+    "motivo": "Venda"
+  }
+]
