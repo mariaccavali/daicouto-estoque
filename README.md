@@ -120,5 +120,3 @@ O sistema não tem cadastro de usuários: o acesso é protegido por **um único 
 ## Deploy (produção)
 
 **Endereço do sistema na Web:** `PREENCHER: https://SEU-APP.onrender.com`
-
-> O sistema está hospedado no plano gratuito do Render, que "dorme" após ~15 minutos sem uso. O primeiro acesso depois disso pode levar de 30 a 60 segundos.
